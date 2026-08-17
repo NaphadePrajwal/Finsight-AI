@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+groq
+pypdf2
+openpyxl
+requests
+python-multipart
+reportlab
+plotly
+pandas
+streamlit
